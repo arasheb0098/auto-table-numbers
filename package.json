@@ -1,0 +1,25 @@
+{
+	"name": "auto-table-numbers",
+	"version": "1.0.0",
+	"description": "A Lightweight Plugin That Automatically Numbers Table Rows With Optional Options",
+	"main": "dist/AutoTableNumbers.min.js",
+	"files": [
+		"dist",
+		"files"
+	],
+	"keywords": [
+		"table",
+		"autonumber",
+		"vanilla",
+		"jquery",
+		"javascript",
+		"plugin"
+	],
+	"license": "MIT",
+	"author": "ArAsH",
+	"homepage": "https://github.com/arasheb0098/auto-table-numbers",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/arasheb0098/auto-table-numbers.git"
+	}
+}
